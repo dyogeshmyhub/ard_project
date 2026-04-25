@@ -1,0 +1,10 @@
+# PlatformIO
+.pio/
+.vscode/
+lib/
+include/
+src/main.cpp
+*.tmp
+*.bak
+*.cache
+*.log
